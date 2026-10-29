@@ -1,0 +1,26 @@
+{
+  "name": "companion-module-feelworld-l4",
+  "version": "1.0.0",
+  "main": "src/main.js",
+  "license": "MIT",
+  "description": "Bitfocus Companion module for the Feelworld L4 video switcher (TCP 12000)",
+  "author": "Hugo Correa <hugocorreagomez@gmail.com>",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bitfocus/companion-module-feelworld-l4.git"
+  },
+  "bugs": {
+    "url": "https://github.com/bitfocus/companion-module-feelworld-l4/issues"
+  },
+  "scripts": {
+    "package": "companion-module-build",
+    "check": "companion-module-check",
+    "testar": "node testar.js"
+  },
+  "dependencies": {
+    "@companion-module/base": "~1.14.1"
+  },
+  "devDependencies": {
+    "@companion-module/tools": "^2.7.2"
+  }
+}
