@@ -9,9 +9,6 @@ discover the switcher on the network).
 
 Tested with firmware V1.0.24.
 
-> The module user interface (action, feedback and variable names) is in **Brazilian
-> Portuguese**. This help file is bilingual.
-
 ## What it controls
 
 PVW input (main layer and 2nd layer for PIP/Key), PGM direct, CUT, AUTO, PVW mode
@@ -25,9 +22,9 @@ See [companion/HELP.md](companion/HELP.md) for the full reference.
 ## Development
 
 ```
-npm install
-npm run check      # official module checker
-npm run package    # builds the .tgz
+yarn install
+yarn run check     # official module checker
+yarn run package   # builds the .tgz
 node testar.js 192.168.0.50   # talks to a real L4, without Companion
 ```
 

@@ -6,7 +6,7 @@
   "name": "feelworld-l4",
   "shortname": "Feelworld L4",
   "description": "Feelworld L4 video switcher: PVW/PGM, CUT, AUTO, mode, transitions, T-bar and audio over the LAN (TCP 12000)",
-  "version": "1.0.0",
+  "version": "0.0.0",
   "license": "MIT",
   "repository": "https://github.com/bitfocus/companion-module-feelworld-l4",
   "bugs": "https://github.com/bitfocus/companion-module-feelworld-l4/issues",

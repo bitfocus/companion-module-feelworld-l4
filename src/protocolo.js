@@ -36,7 +36,7 @@ const ENTRADAS = [
 ]
 
 const MODOS = [
-	{ id: 0, nome: 'Principal' },
+	{ id: 0, nome: 'Main' },
 	{ id: 1, nome: 'PIP' },
 	{ id: 2, nome: 'Key' },
 ]
@@ -48,9 +48,9 @@ const FONTES_AUDIO = [
 	{ id: 2, nome: 'HDMI 3' },
 	{ id: 3, nome: 'HDMI 4' },
 	{ id: 4, nome: 'SDI' },
-	{ id: 5, nome: 'AFV (segue o vídeo)' },
-	{ id: 6, nome: 'Desligado' },
-	{ id: 7, nome: 'Entrada de áudio (AUX)' },
+	{ id: 5, nome: 'AFV (audio follows video)' },
+	{ id: 6, nome: 'Off' },
+	{ id: 7, nome: 'Audio input (AUX)' },
 ]
 
 const NUM_EFEITOS = 13 // 00..0C, a ordem é a do painel de efeitos da L4
